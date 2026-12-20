@@ -1,6 +1,140 @@
 {
- "updated_at": "2026-11-23T06:33:46+00:00",
+ "updated_at": "2026-12-20T00:08:03+00:00",
  "news": [
+  {
+   "id": "avery-nrf-2027",
+   "date": "2026-12-18",
+   "title_th": "Avery Dennison เตรียมโชว์ RFID ระดับชิ้นสินค้าเป็นฐานข้อมูลให้ AI ค้าปลีกในงาน NRF 2027",
+   "summary_th": "Avery Dennison จะสาธิตโซลูชันที่งาน NRF 2027 (10-12 ม.ค.) รวมถึงอินเลย์ RFID AD IdentiFresh สำหรับจัดการสต็อกและวันหมดอายุของสินค้าสด เพื่อลดของเสียและแรงงาน",
+   "title_en": "When data precision becomes the ground truth for AI: Avery Dennison gets set for NRF 2027",
+   "source_name": "Avery Dennison",
+   "url": "https://www.averydennison.com/en/home/news/press-releases.html",
+   "category": "rfid",
+   "vendors": [
+    "Avery Dennison"
+   ],
+   "region": "Global"
+  },
+  {
+   "id": "impinj-fineline-jewelry-gen2x",
+   "date": "2026-12-15",
+   "title_th": "Impinj Gen2X ช่วยนับสต็อกเครื่องประดับได้แม่นขึ้นจาก 84% เป็น 97%",
+   "summary_th": "FineLine Technologies ใช้ชิป Impinj M800 ที่รองรับ Gen2X กับแท็กเครื่องประดับขนาดเล็ก ผลทดสอบความแม่นยำการนับสต็อกเพิ่มจาก 84% เป็น 97% และใช้เวลานับลดลง 55% โดย Mitchell Stores วางแผนใช้จริงในปี 2027",
+   "title_en": "FineLine and Impinj Expand Item Visibility to High-Value Jewelry with Gen2X",
+   "source_name": "Impinj",
+   "url": "https://www.impinj.com/library/blog/fineline-impinj-expand-item-visibility-to-high-value-jewelry-with-gen2x",
+   "category": "rfid",
+   "vendors": [
+    "Impinj"
+   ],
+   "region": "United States"
+  },
+  {
+   "id": "datalogic-whisper-isv",
+   "date": "2026-12-14",
+   "title_th": "Datalogic ดึง Whisper เข้าโปรแกรม ISV ติดตามพาเลทและ roll cage ผ่าน mobile computer",
+   "summary_th": "Datalogic รับ Whisper ผู้เชี่ยวชาญ asset tracking ด้วยแท็ก BLE เข้าโปรแกรม ISV Partner ทำให้ mobile computer รุ่นปัจจุบันของ Datalogic ติดตามพาเลท roll cage และสินค้ามูลค่าสูงระหว่างคลังกับลูกค้าได้อัตโนมัติ",
+   "title_en": "Datalogic and Whisper bring new visibility to the assets that keep logistics moving",
+   "source_name": "Datalogic",
+   "url": "https://www.datalogic.com/eng/media-center/press-releases/datalogic-and-whisper-bring-new-visibility-to-the-assets-that-keep-logistics-moving-nd-8882.html",
+   "category": "corporate",
+   "vendors": [
+    "Datalogic"
+   ],
+   "region": "Global"
+  },
+  {
+   "id": "std-30",
+   "date": "2026-12-10",
+   "title_th": "EU เสนอ European Product Act ให้ Digital Product Passport เป็นมาตรฐานหลักของการปฏิบัติตามกฎสินค้า",
+   "summary_th": "คณะกรรมาธิการยุโรปเสนอ European Product Act ที่กำหนดกรอบ Digital Product Passport (DPP) ร่วมกันข้ามกฎหมายสินค้าหลายฉบับ โดยเข้าถึงผ่าน data carrier เช่น QR code และกำหนดให้ marketplace ออนไลน์ต้องตรวจสอบ ขณะนี้ยังเป็นร่างกฎหมาย",
+   "title_en": "Commission proposes new European Product Act to strengthen product safety, simplify rules, and support refurbishment",
+   "source_name": "European Commission",
+   "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2738/IP_26_2738_EN.pdf",
+   "category": "standards",
+   "vendors": [],
+   "region": "EU"
+  },
+  {
+   "id": "zebra-maersk-australia",
+   "date": "2026-12-09",
+   "title_th": "Maersk Australia เพิ่มปริมาณออร์เดอร์ต่อวัน 25% ด้วยอุปกรณ์ Zebra",
+   "summary_th": "Maersk Australia ขยายระบบคลังสินค้าทั่วประเทศด้วย mobile computer, rugged scanner และเครื่องพิมพ์ของ Zebra Technologies ส่งผลให้ปริมาณออร์เดอร์ต่อวันเพิ่มขึ้น 25%",
+   "title_en": "Maersk Australia Boosts Daily Order Throughput by 25% with Zebra Technologies",
+   "source_name": "Zebra Technologies",
+   "url": "https://www.zebra.com/us/en/about-zebra/newsroom/press-releases/2026/maersk-australia-boosts-daily-order-throughput-by-25-with-zebra-technologies.html",
+   "category": "market",
+   "vendors": [
+    "Zebra Technologies"
+   ],
+   "region": "Australia"
+  },
+  {
+   "id": "impinj-cco-aileen-ryan",
+   "date": "2026-12-07",
+   "title_th": "Impinj แต่งตั้ง Aileen Ryan อดีต CEO ของ RAIN Alliance เป็น Chief Commercial Officer",
+   "summary_th": "Impinj แต่งตั้ง Aileen Ryan เป็น Chief Commercial Officer ดูแลลูกค้าองค์กร กลยุทธ์ และการส่งมอบโซลูชัน โดยก่อนหน้านี้เธอเป็นประธานและ CEO ของ RAIN Alliance",
+   "title_en": "Impinj Expands Leadership Team, Appointing Aileen Ryan Chief Commercial Officer",
+   "source_name": "Impinj",
+   "url": "https://www.impinj.com/library/blog/impinj-announces-aileen-ryan-chief-commercial-officer",
+   "category": "corporate",
+   "vendors": [
+    "Impinj"
+   ],
+   "region": "Global"
+  },
+  {
+   "id": "sea-32",
+   "date": "2026-12-03",
+   "title_th": "ไทยเร่งใช้แพลตฟอร์มตรวจสอบย้อนกลับ EUDR ก่อนบังคับใช้ 30 ธ.ค. 2026",
+   "summary_th": "สวก. (ARDA) ผลักดันแพลตฟอร์มตรวจสอบย้อนกลับฟรีที่ครอบคลุมแปลงเกษตรกว่า 2.2 ล้านแปลง เพื่อให้ผู้ส่งออกสินค้าเกษตรไทย เช่น ยาง ปาล์ม กาแฟ ไปยัง EU พร้อมรับกฎ EUDR ที่ใช้กับบริษัทขนาดใหญ่และกลางตั้งแต่ 30 ธ.ค. 2026",
+   "title_en": "Thailand Promotes Digital Traceability Platform for EU-Bound Agricultural Exports",
+   "source_name": "US-ASEAN Business Council",
+   "url": "https://www.usasean.org/article/thailand-promotes-digital-traceability-platform-eu-bound-agricultural-exports",
+   "category": "sea",
+   "vendors": [],
+   "region": "Thailand"
+  },
+  {
+   "id": "cognex-realsense-closed",
+   "date": "2026-12-02",
+   "title_th": "Cognex ปิดดีลซื้อ RealSense มูลค่าราว 500 ล้านดอลลาร์ ขยายสู่ระบบมองเห็นของหุ่นยนต์",
+   "summary_th": "Cognex ซื้อกิจการ RealSense ผู้นำกล้องวัดความลึกสำหรับหุ่นยนต์สำเร็จเมื่อ 1 ธ.ค. 2026 ด้วยเงินสดราว 500 ล้านดอลลาร์ เพื่อสร้างแพลตฟอร์มที่ครอบคลุม industrial ID, machine vision 2D/3D และ robotic perception",
+   "title_en": "Cognex Completes Acquisition of RealSense",
+   "source_name": "Cognex (SEC 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/851205/000085120526000092/a12126-8kxexhibit991.htm",
+   "category": "corporate",
+   "vendors": [
+    "Cognex"
+   ],
+   "region": "Global"
+  },
+  {
+   "id": "sea-31",
+   "date": "2026-12-01",
+   "title_th": "CP AXTRA (Makro–Lotus's) ลงนาม MoU ยกระดับความปลอดภัยอาหารและระบบตรวจสอบย้อนกลับ",
+   "summary_th": "CP AXTRA ผู้ให้บริการ Makro และ Lotus's ร่วมกับมหาวิทยาลัยเกษตรศาสตร์ Bureau Veritas และห้องแล็บอีกสองแห่ง ลงนาม MoU พัฒนามาตรฐานความปลอดภัยอาหารและระบบตรวจสอบย้อนกลับตลอดห่วงโซ่อุปทาน",
+   "title_en": "Makro–Lotus's partners with experts to boosts food safety with traceability system",
+   "source_name": "Nation Thailand",
+   "url": "https://www.nationthailand.com/pr-news/pr-news/40074145",
+   "category": "sea",
+   "vendors": [],
+   "region": "Thailand"
+  },
+  {
+   "id": "zebra-hc201-hc501",
+   "date": "2026-12-01",
+   "title_th": "Zebra เปิดตัว HC201 และ HC501 mobile computer สำหรับโรงพยาบาล พร้อม AI บนเครื่องและคลาวด์",
+   "summary_th": "Zebra Technologies เปิดตัว mobile computer เกรดการแพทย์รุ่น HC201 และ HC501 สำหรับบุคลากรด่านหน้าในโรงพยาบาล ช่วยเรื่องการสื่อสาร งานเอกสารอัตโนมัติ และความปลอดภัยของผู้ป่วย",
+   "title_en": "New Zebra Technologies' Healthcare Mobile Computers Simplify Workflows with On-Device and Cloud AI",
+   "source_name": "Zebra Technologies",
+   "url": "https://www.zebra.com/us/en/about-zebra/newsroom/press-releases/2026/new-zebra-technologies-healthcare-mobile-computers-simplify-workflows-with-on-device-and-cloud-ai.html",
+   "category": "product",
+   "vendors": [
+    "Zebra Technologies"
+   ],
+   "region": "Global"
+  },
   {
    "id": "sea-02",
    "date": "2026-11-30",
@@ -9,6 +143,18 @@
    "title_en": "GS1 Thailand Annual Meeting 2026: Passport to the Global Market",
    "source_name": "GS1 Thailand",
    "url": "https://service.gs1th.org/event/Event/Agenda?eventId=6",
+   "category": "sea",
+   "vendors": [],
+   "region": "Thailand"
+  },
+  {
+   "id": "sea-30",
+   "date": "2026-11-30",
+   "title_th": "GS1 Thailand ประกาศยุทธศาสตร์ปี 2570 ร่วมมือกับ อย. ผลักดัน SMART Barcode",
+   "summary_th": "ในงานประชุมประจำปี 2569 ประธาน GS1 Thailand ประกาศทิศทางปี 2570 ที่ผลักดัน SMART Barcode (2D) และฉลากดิจิทัลร่วมกับ อย. รวมถึงเตรียมผู้ผลิตไทยให้พร้อมสำหรับ Digital Product Passport ของ EU",
+   "title_en": "Pipope Chokvathana Unveils GS1 Thailand Strategy for 2027 in Collaboration with FDA to Promote SMART Barcode",
+   "source_name": "สภาอุตสาหกรรมแห่งประเทศไทย (FTI)",
+   "url": "https://fti.or.th/news/1832-pipope-chokvathana-unveils-gs1-thailand-strategy-for-2027",
    "category": "sea",
    "vendors": [],
    "region": "Thailand"
@@ -1126,9 +1272,9 @@
     "kiosks"
    ],
    "ticker": "ZBRA",
-   "latest_move_th": "ยอดขาย Q3/2026 โต 22.3% แตะ 1,614 ล้านดอลลาร์ และขึ้นราคา mobile computer ราว 15% เพื่อรับต้นทุนหน่วยความจำ",
-   "latest_date": "2026-11-03",
-   "url": "https://investors.zebra.com/news-and-events/news/news-details/2026/Zebra-Technologies-Announces-Third-Quarter-2026-Results/default.aspx",
+   "latest_move_th": "Maersk Australia เพิ่มปริมาณออร์เดอร์ต่อวัน 25% ด้วยอุปกรณ์ Zebra",
+   "latest_date": "2026-12-09",
+   "url": "https://www.zebra.com/us/en/about-zebra/newsroom/press-releases/2026/maersk-australia-boosts-daily-order-throughput-by-25-with-zebra-technologies.html",
    "website": "https://www.zebra.com"
   },
   {
@@ -1157,9 +1303,9 @@
     "safety sensors"
    ],
    "ticker": null,
-   "latest_move_th": "เปิดตัว Smart Vision Suite for Logistics (18 พ.ย. 2026) หลังถูกถอนหุ้นออกจากตลาดเมื่อ 9 ก.ย. 2026 จาก tender offer ของ Hydra",
-   "latest_date": "2026-11-18",
-   "url": "https://www.datalogic.com/eng/media-center/press-releases/datalogic-expands-its-software-solutions-portfolio-with-smart-vision-suite-for-logistics-nd-8872.html",
+   "latest_move_th": "Datalogic ดึง Whisper เข้าโปรแกรม ISV ติดตามพาเลทและ roll cage ผ่าน mobile computer",
+   "latest_date": "2026-12-14",
+   "url": "https://www.datalogic.com/eng/media-center/press-releases/datalogic-and-whisper-bring-new-visibility-to-the-assets-that-keep-logistics-moving-nd-8882.html",
    "website": "https://www.datalogic.com"
   },
   {
@@ -1171,9 +1317,9 @@
     "3D vision"
    ],
    "ticker": "CGNX",
-   "latest_move_th": "ทำรายได้ Q3/2026 สูงสุดเป็นประวัติการณ์ 313 ล้านดอลลาร์ และกำลังซื้อ RealSense มูลค่า 500 ล้านดอลลาร์",
-   "latest_date": "2026-11-04",
-   "url": "https://www.prnewswire.com/news-releases/cognex-reports-third-quarter-2026-results-302929644.html",
+   "latest_move_th": "Cognex ปิดดีลซื้อ RealSense มูลค่าราว 500 ล้านดอลลาร์ ขยายสู่ระบบมองเห็นของหุ่นยนต์",
+   "latest_date": "2026-12-02",
+   "url": "https://www.sec.gov/Archives/edgar/data/851205/000085120526000092/a12126-8kxexhibit991.htm",
    "website": "https://www.cognex.com"
   },
   {
@@ -1342,9 +1488,9 @@
     "BLE labels"
    ],
    "ticker": "AVY",
-   "latest_move_th": "ยอดขาย Q3/2026 โต 5.2% แตะ 2.3 พันล้านดอลลาร์ หลังเปิดตัวฉลาก BLE ตระกูล AD Visi",
-   "latest_date": "2026-10-29",
-   "url": "http://www.sec.gov/Archives/edgar/data/8818/000000881826000162/ex9918k10-29x26.htm",
+   "latest_move_th": "Avery Dennison เตรียมโชว์ RFID ระดับชิ้นสินค้าเป็นฐานข้อมูลให้ AI ค้าปลีกในงาน NRF 2027",
+   "latest_date": "2026-12-18",
+   "url": "https://www.averydennison.com/en/home/news/press-releases.html",
    "website": "https://rfid.averydennison.com"
   },
   {
@@ -1355,9 +1501,9 @@
     "RFID readers"
    ],
    "ticker": "PI",
-   "latest_move_th": "รายได้ Q3/2026 ทำสถิติใหม่ 112.1 ล้านดอลลาร์ จากชิป M800 และ Gen2X",
-   "latest_date": "2026-10-28",
-   "url": "https://investor.impinj.com/news/press-release/2026/Impinj-Reports-Third-Quarter-2026-Financial-Results/default.aspx",
+   "latest_move_th": "Impinj Gen2X ช่วยนับสต็อกเครื่องประดับได้แม่นขึ้นจาก 84% เป็น 97%",
+   "latest_date": "2026-12-15",
+   "url": "https://www.impinj.com/library/blog/fineline-impinj-expand-item-visibility-to-high-value-jewelry-with-gen2x",
    "website": "https://www.impinj.com"
   }
  ],
