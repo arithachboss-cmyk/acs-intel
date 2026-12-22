@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T00:07:05+00:00",
+ "updated_at": "2026-12-22T00:07:20+00:00",
  "news": [
   {
    "id": "argox-aip-series",
@@ -28,6 +28,35 @@
     "Avery Dennison"
    ],
    "region": "Global"
+  },
+  {
+   "id": "unitech-ht730-plus-uhf",
+   "date": "2026-12-18",
+   "title_th": "Unitech เปิดตัว HT730 Plus UHF เครื่อง RFID มือถือแบบทนทาน ชิป Impinj E710 อ่านไกล 25 เมตร",
+   "summary_th": "Unitech เปิดตัว HT730 Plus UHF handheld RFID terminal แบบ rugged ใช้ชิป Impinj E710 ระยะอ่านสูงสุด 25 เมตร สำหรับนับสต็อก รับสินค้า และตรวจการจัดส่งในคลังและงานโลจิสติกส์",
+   "title_en": "unitech Launches HT730 Plus UHF Rugged RFID Handheld Terminal with Impinj E710 and 25m Read Range",
+   "source_name": "Techcon Solution",
+   "url": "https://www.techcon-solution.com/news/2026-12-21-unitech-ht730-plus-uhf-rfid-handheld-terminal/",
+   "category": "rfid",
+   "vendors": [
+    "Unitech",
+    "Impinj"
+   ],
+   "region": "Global"
+  },
+  {
+   "id": "sato-cl4-cl6-sxr-anz",
+   "date": "2026-12-18",
+   "title_th": "SATO เปิดตัวเครื่องพิมพ์ฉลากอุตสาหกรรม CL4-SXR และ CL6-SXR ในออสเตรเลียและนิวซีแลนด์",
+   "summary_th": "SATO นำเครื่องพิมพ์ฉลากอุตสาหกรรมเรือธง CL4-SXR และ CL6-SXR ที่มีระบบ AI คาดการณ์การบำรุงรักษาและพิมพ์ความเร็วสูง เข้าตลาด ANZ",
+   "title_en": "SATO launches industrial label printers in ANZ",
+   "source_name": "Print21",
+   "url": "https://print21.com.au/sato-launches-industrial-label-printers-in-anz/",
+   "category": "product",
+   "vendors": [
+    "SATO"
+   ],
+   "region": "Australia/NZ"
   },
   {
    "id": "impinj-fineline-jewelry-gen2x",
@@ -1461,9 +1490,9 @@
     "RFID"
    ],
    "ticker": null,
-   "latest_move_th": "เปิดตัวแท็บเล็ต rugged TB170 Plus ระบบ Windows 11 รองรับ Wi-Fi 6E",
-   "latest_date": "2026-11-11",
-   "url": "https://www.ute.com/apac/news/articles",
+   "latest_move_th": "Unitech เปิดตัว HT730 Plus UHF เครื่อง RFID มือถือแบบทนทาน ชิป Impinj E710 อ่านไกล 25 เมตร",
+   "latest_date": "2026-12-18",
+   "url": "https://www.techcon-solution.com/news/2026-12-21-unitech-ht730-plus-uhf-rfid-handheld-terminal/",
    "website": "https://www.ute.com"
   },
   {
