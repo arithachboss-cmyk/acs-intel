@@ -1,6 +1,20 @@
 {
- "updated_at": "2026-12-22T00:07:20+00:00",
+ "updated_at": "2026-12-23T00:07:12+00:00",
  "news": [
+  {
+   "id": "datalogic-nrf-2027-intelligent-store",
+   "date": "2026-12-22",
+   "title_th": "Datalogic เปิดตัว RFID portfolio ชุดแรก, Vision Tab และ Smart Vision Suite บนสแกนเนอร์ Magellan สำหรับงาน NRF 2027",
+   "summary_th": "Datalogic ประกาศ 3 เรื่องหลักก่อนงาน NRF 2027: Smart Vision Suite for Retail ที่ใช้ AI บนสแกนเนอร์ Magellan 9600i/9900i ตรวจการสแกนผิดและการสลับฉลาก, แท็บเล็ต Datalogic Vision Tab และ RFID portfolio ชุดแรกพร้อมซอฟต์แวร์คลาวด์ Nebula รวมถึงรองรับ GS1 Digital Link ในระบบ self-shopping",
+   "title_en": "WELCOME TO THE INTELLIGENT STORE ERA: Datalogic at NRF 2027",
+   "source_name": "Datalogic",
+   "url": "https://www.datalogic.com/eng/media-center/press-releases/welcome-to-the-intelligent-store-era-datalogic-at-nrf-2027-nd-8898.html",
+   "category": "product",
+   "vendors": [
+    "Datalogic"
+   ],
+   "region": "Global"
+  },
   {
    "id": "argox-aip-series",
    "date": "2026-12-19",
@@ -57,6 +71,18 @@
     "SATO"
    ],
    "region": "Australia/NZ"
+  },
+  {
+   "id": "ups-europe-rfid-rollout",
+   "date": "2026-12-16",
+   "title_th": "UPS เริ่มใช้ RFID ติดตามพัสดุในยุโรป เริ่มที่เยอรมนีและฝรั่งเศส",
+   "summary_th": "UPS ขยายการใช้ฉลาก RFID และเครื่องอ่านในศูนย์คัดแยกและรถขนส่งมายังยุโรป เริ่มจากพัสดุพรีเมียมในเยอรมนีและฝรั่งเศส และวางแผนขยายอย่างรวดเร็วในปี 2027 หลังจากในสหรัฐฯ ลดการโหลดพัสดุผิดได้ 80%",
+   "title_en": "UPS begins European RFID rollout",
+   "source_name": "Logistics Manager",
+   "url": "https://www.logisticsmanager.com/ups-begins-european-rfid-rollout/",
+   "category": "rfid",
+   "vendors": [],
+   "region": "Europe"
   },
   {
    "id": "impinj-fineline-jewelry-gen2x",
@@ -1360,9 +1386,9 @@
     "safety sensors"
    ],
    "ticker": null,
-   "latest_move_th": "Datalogic ดึง Whisper เข้าโปรแกรม ISV ติดตามพาเลทและ roll cage ผ่าน mobile computer",
-   "latest_date": "2026-12-14",
-   "url": "https://www.datalogic.com/eng/media-center/press-releases/datalogic-and-whisper-bring-new-visibility-to-the-assets-that-keep-logistics-moving-nd-8882.html",
+   "latest_move_th": "Datalogic เปิดตัว RFID portfolio ชุดแรก, Vision Tab และ Smart Vision Suite บนสแกนเนอร์ Magellan สำหรับงาน NRF 2027",
+   "latest_date": "2026-12-22",
+   "url": "https://www.datalogic.com/eng/media-center/press-releases/welcome-to-the-intelligent-store-era-datalogic-at-nrf-2027-nd-8898.html",
    "website": "https://www.datalogic.com"
   },
   {
